@@ -204,3 +204,7 @@ CAN|DONE|ok=7|fail=0
 ```
 
 Built, not run: the board is psu_hmi's (plans/refactor_analysis/sam_board_runs.md, step 143 P10).
+
+## License
+
+MIT, see [LICENSE](LICENSE).
